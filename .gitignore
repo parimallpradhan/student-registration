@@ -1,0 +1,12 @@
+# Database credentials
+/etc/pari-tech/
+db.php
+
+# Environment files
+.env
+
+# Temporary database testing
+test-db.php
+
+# Logs
+*.log
